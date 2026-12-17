@@ -156,6 +156,8 @@ The application requires the following permissions:
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
 ## Dependencies
+To build and run the app with Firebase, add your own `google-services.json` file under `app/`. Download it from your Firebase project after registering the Android app with package name `com.works.muhtas2`. The configuration file is intentionally excluded from this repository.
+
 Make sure to include these dependencies in your build.gradle file before building the project.
 ```groovy
 dependencies {

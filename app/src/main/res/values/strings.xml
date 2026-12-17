@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">MedMobile</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="header">MedMobile</string>
+    <string name="register">Register</string>
+    <string name="login">Log in</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Log out</string>
+    <string name="news">News</string>
+    <string name="appointment">Book an appointment</string>
+    <string name="cancel">Cancel</string>
+    <string name="doctor">Continue as a doctor</string>
+    <string name="patient">Continue as a patient</string>
+    <string name="change_language">Change language</string>
+    <string name="select_language">Select language</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="appointments">Appointments</string>
+    <string name="patients">My patients</string>
+    <string name="doctors">Doctors</string>
+    <string name="name">Name</string>
+    <string name="surname">Surname</string>
+    <string name="age">Age</string>
+    <string name="email_label">Email</string>
+    <string name="specialty">Specialty</string>
+    <string name="field">Field</string>
+    <string name="note">Note</string>
+    <string name="time">Time</string>
+    <string name="date">Date</string>
+    <string name="selected_time">Selected time</string>
+    <string name="appointment_note_hint">Enter a note</string>
+    <string name="doctor_email_hint">Email (@doctor)</string>
+    <string name="patient_email_hint">Email (@patient)</string>
+    <string name="old_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="delete_account">Delete account</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="save">Save</string>
+    <string name="confirm">Confirm</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="confirm_logout">Are you sure you want to log out?</string>
+    <string name="logout_title">Log out</string>
+    <string name="cancel_appointment_title">Cancel appointment</string>
+    <string name="cancel_appointment_message">Are you sure you want to cancel this appointment?</string>
+    <string name="delete_account_message">Are you sure you want to delete your account?</string>
+    <string name="confirm_update">Do you want to save these changes?</string>
+    <string name="fill_all_fields">Please complete all required fields.</string>
+    <string name="invalid_doctor_email">Enter a valid doctor email address.</string>
+    <string name="invalid_patient_email">Enter a valid patient email address.</string>
+    <string name="login_success">You have logged in successfully.</string>
+    <string name="registration_success">Account created successfully.</string>
+    <string name="no_sunday_appointments">Appointments are not available on Sundays.</string>
+    <string name="business_hours_only">Choose a time between 9:00 AM and 5:00 PM.</string>
+    <string name="select_date_first">Please select a date first.</string>
+    <string name="appointment_created">Your appointment has been booked.</string>
+    <string name="appointment_deleted">Appointment cancelled.</string>
+    <string name="appointment_delete_failed">Could not cancel the appointment.</string>
+    <string name="appointment_delete_confirm">Are you sure you want to cancel this appointment?</string>
+    <string name="account_delete_title">Delete account</string>
+    <string name="account_deleted">Account deleted.</string>
+    <string name="update_confirmation_title">Confirm changes</string>
+    <string name="gallery_permission_denied">Gallery access permission was denied.</string>
+    <string name="password_update_failed">Could not update password: %1$s</string>
+    <string name="old_password_incorrect">Current password is incorrect: %1$s</string>
+    <string name="profile_updated">Profile updated successfully.</string>
+    <string name="profile_update_failed">Could not update profile: %1$s</string>
+    <string name="appointment_date_time">Date: %1$s\nTime: %2$s</string>
+    <string name="profile_value">Name: %1$s</string>
+    <string name="surname_value">Surname: %1$s</string>
+    <string name="age_value">Age: %1$s</string>
+    <string name="email_value">Email: %1$s</string>
+    <string name="field_value">Specialty: %1$s</string>
+    <string name="doctor_age_value">Age: %1$s</string>
+    <string name="appointment_date_value">Date: %1$s</string>
+    <string name="appointment_time_value">Time: %1$s</string>
+    <string name="appointment_note_value">Note: %1$s</string>
+    <string name="patient_name_value">Patient: %1$s</string>
+    <string name="doctor_name_value">Doctor: %1$s</string>
+    <string name="unknown_value">N/A</string>
+    <string name="title">Title</string>
+    <string name="my_appointments">My appointments</string>
+    <string name="doctor_name_label">Doctor name</string>
+    <string name="patient_name_label">Patient name</string>
+
+    <string-array name="doctor_specialties">
+        <item>Oral and Dental Health</item>
+        <item>Anesthesiology and Reanimation</item>
+        <item>Nutrition and Dietetics</item>
+        <item>Neurosurgery</item>
+        <item>Pediatric Surgery</item>
+        <item>Pediatric Endocrinology</item>
+        <item>Pediatric Infectious Diseases</item>
+        <item>Pediatric Gastroenterology</item>
+        <item>Pediatric Hematology</item>
+        <item>Pediatric Cardiology</item>
+        <item>Pediatric Nephrology</item>
+        <item>Child and Adolescent Psychiatry</item>
+        <item>Pediatrics</item>
+        <item>Pediatric Urology</item>
+        <item>Dermatology</item>
+        <item>Endocrinology and Metabolic Diseases</item>
+        <item>Physical Medicine and Rehabilitation</item>
+        <item>Gastroenterology</item>
+        <item>General Surgery</item>
+        <item>Medical Genetics</item>
+        <item>Thoracic Surgery</item>
+        <item>Pulmonology</item>
+        <item>Ophthalmology</item>
+        <item>Hematology</item>
+        <item>Internal Medicine</item>
+        <item>Immunology</item>
+        <item>Gynecologic Oncology</item>
+        <item>Obstetrics and Gynecology</item>
+        <item>Cardiovascular Surgery</item>
+        <item>Cardiology</item>
+        <item>Otolaryngology</item>
+        <item>Microbiology</item>
+        <item>Nephrology</item>
+        <item>Neonatology</item>
+        <item>Neurology</item>
+        <item>Neurosurgery</item>
+        <item>Orthopedics and Traumatology</item>
+        <item>Plastic, Reconstructive and Aesthetic Surgery</item>
+        <item>Psychiatry</item>
+        <item>Radiation Oncology</item>
+        <item>Radiology</item>
+        <item>Medical Biochemistry</item>
+        <item>Medical Genetics</item>
+        <item>Medical Microbiology</item>
+        <item>Medical Oncology</item>
+        <item>Pathology</item>
+        <item>Medical Pharmacology</item>
+        <item>Urology</item>
+    </string-array>
+</resources>

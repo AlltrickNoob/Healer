@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">MedMobile</string>
+    <string name="email">E-posta</string>
+    <string name="password">Şifre</string>
+    <string name="header">MedMobile</string>
+    <string name="register">Kayıt Ol</string>
+    <string name="login">Giriş Yap</string>
+    <string name="profile">Profil</string>
+    <string name="logout">Çıkış Yap</string>
+    <string name="news">Haberler</string>
+    <string name="appointment">Randevu Al</string>
+    <string name="cancel">İptal Et</string>
+    <string name="doctor">Doktor olarak devam et</string>
+    <string name="patient">Hasta olarak devam et</string>
+    <string name="change_language">Dili değiştir</string>
+    <string name="select_language">Dil seçin</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="appointments">Randevular</string>
+    <string name="patients">Hastalarım</string>
+    <string name="doctors">Doktorlarımız</string>
+    <string name="name">İsim</string>
+    <string name="surname">Soyisim</string>
+    <string name="age">Yaş</string>
+    <string name="email_label">E-posta</string>
+    <string name="specialty">Uzmanlık</string>
+    <string name="field">Alan</string>
+    <string name="note">Not</string>
+    <string name="time">Saat</string>
+    <string name="date">Tarih</string>
+    <string name="selected_time">Seçilen saat</string>
+    <string name="appointment_note_hint">Notunuzu girin</string>
+    <string name="doctor_email_hint">E-posta (@doctor)</string>
+    <string name="patient_email_hint">E-posta (@patient)</string>
+    <string name="old_password">Mevcut şifre</string>
+    <string name="new_password">Yeni şifre</string>
+    <string name="delete_account">Hesabı Sil</string>
+    <string name="edit_profile">Düzenle</string>
+    <string name="save">Kaydet</string>
+    <string name="confirm">Onayla</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="confirm_logout">Çıkış yapmak istediğinizden emin misiniz?</string>
+    <string name="logout_title">Çıkış Yap</string>
+    <string name="cancel_appointment_title">Randevuyu iptal et</string>
+    <string name="cancel_appointment_message">Bu randevuyu iptal etmek istediğinizden emin misiniz?</string>
+    <string name="delete_account_message">Hesabınızı silmek istediğinizden emin misiniz?</string>
+    <string name="confirm_update">Değişiklikleri kaydetmek istiyor musunuz?</string>
+    <string name="fill_all_fields">Lütfen gerekli tüm alanları doldurun.</string>
+    <string name="invalid_doctor_email">Geçerli bir doktor e-posta adresi girin.</string>
+    <string name="invalid_patient_email">Geçerli bir hasta e-posta adresi girin.</string>
+    <string name="login_success">Başarıyla giriş yaptınız.</string>
+    <string name="registration_success">Hesap başarıyla oluşturuldu.</string>
+    <string name="no_sunday_appointments">Pazar günleri randevu alınamaz.</string>
+    <string name="business_hours_only">09.00 ile 17.00 arasında bir saat seçin.</string>
+    <string name="select_date_first">Lütfen önce bir tarih seçin.</string>
+    <string name="appointment_created">Randevunuz oluşturuldu.</string>
+    <string name="appointment_deleted">Randevu iptal edildi.</string>
+    <string name="appointment_delete_failed">Randevu iptal edilemedi.</string>
+    <string name="appointment_delete_confirm">Bu randevuyu iptal etmek istediğinizden emin misiniz?</string>
+    <string name="account_delete_title">Hesabı sil</string>
+    <string name="account_deleted">Hesap silindi.</string>
+    <string name="update_confirmation_title">Değişiklikleri onayla</string>
+    <string name="gallery_permission_denied">Galeri erişim izni reddedildi.</string>
+    <string name="password_update_failed">Şifre güncellenemedi: %1$s</string>
+    <string name="old_password_incorrect">Mevcut şifre hatalı: %1$s</string>
+    <string name="profile_updated">Profil başarıyla güncellendi.</string>
+    <string name="profile_update_failed">Profil güncellenemedi: %1$s</string>
+    <string name="appointment_date_time">Tarih: %1$s\nSaat: %2$s</string>
+    <string name="profile_value">İsim: %1$s</string>
+    <string name="surname_value">Soyisim: %1$s</string>
+    <string name="age_value">Yaş: %1$s</string>
+    <string name="email_value">E-posta: %1$s</string>
+    <string name="field_value">Uzmanlık: %1$s</string>
+    <string name="doctor_age_value">Yaş: %1$s</string>
+    <string name="appointment_date_value">Tarih: %1$s</string>
+    <string name="appointment_time_value">Saat: %1$s</string>
+    <string name="appointment_note_value">Not: %1$s</string>
+    <string name="patient_name_value">Hasta: %1$s</string>
+    <string name="doctor_name_value">Doktor: %1$s</string>
+    <string name="unknown_value">Belirtilmemiş</string>
+    <string name="title">Başlık</string>
+    <string name="my_appointments">Randevularım</string>
+    <string name="doctor_name_label">Doktor adı</string>
+    <string name="patient_name_label">Hasta adı</string>
+
+    <string-array name="doctor_specialties">
+        <item>Ağız ve Diş Sağlığı</item>
+        <item>Anesteziyoloji ve Reanimasyon</item>
+        <item>Beslenme ve Diyetetik</item>
+        <item>Beyin ve Sinir Cerrahisi</item>
+        <item>Çocuk Cerrahisi</item>
+        <item>Çocuk Endokrinolojisi</item>
+        <item>Çocuk Enfeksiyon Hastalıkları</item>
+        <item>Çocuk Gastroenterolojisi</item>
+        <item>Çocuk Hematolojisi</item>
+        <item>Çocuk Kardiyolojisi</item>
+        <item>Çocuk Nefrolojisi</item>
+        <item>Çocuk Psikiyatrisi</item>
+        <item>Çocuk Sağlığı ve Hastalıkları</item>
+        <item>Çocuk Ürolojisi</item>
+        <item>Dermatoloji</item>
+        <item>Endokrinoloji ve Metabolizma Hastalıkları</item>
+        <item>Fiziksel Tıp ve Rehabilitasyon</item>
+        <item>Gastroenteroloji</item>
+        <item>Genel Cerrahi</item>
+        <item>Genetik</item>
+        <item>Göğüs Cerrahisi</item>
+        <item>Göğüs Hastalıkları</item>
+        <item>Göz Hastalıkları</item>
+        <item>Hematoloji</item>
+        <item>İç Hastalıkları (Dahiliye)</item>
+        <item>İmmünoloji</item>
+        <item>Jinekolojik Onkoloji</item>
+        <item>Kadın Hastalıkları ve Doğum</item>
+        <item>Kalp ve Damar Cerrahisi</item>
+        <item>Kardiyoloji</item>
+        <item>Kulak Burun Boğaz Hastalıkları</item>
+        <item>Mikrobiyoloji</item>
+        <item>Nefroloji</item>
+        <item>Neonatoloji</item>
+        <item>Nöroloji</item>
+        <item>Nöroşirurji</item>
+        <item>Ortopedi ve Travmatoloji</item>
+        <item>Plastik, Rekonstrüktif ve Estetik Cerrahi</item>
+        <item>Psikiyatri</item>
+        <item>Radyasyon Onkolojisi</item>
+        <item>Radyoloji</item>
+        <item>Tıbbi Biyokimya</item>
+        <item>Tıbbi Genetik</item>
+        <item>Tıbbi Mikrobiyoloji</item>
+        <item>Tıbbi Onkoloji</item>
+        <item>Tıbbi Patoloji</item>
+        <item>Tıbbi Farmakoloji</item>
+        <item>Üroloji</item>
+    </string-array>
+</resources>
